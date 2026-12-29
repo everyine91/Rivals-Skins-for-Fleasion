@@ -1,2 +1,2 @@
 # Rivals-Skins-for-Fleasion
-My collection of config models and other stuff for my fleasion stuff.
+My collection of Fleasion config models.
